@@ -1,0 +1,100 @@
+.container { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; /* Abstract, vibrant gradient background */ background: linear-gradient(135deg, #1f1c2c, #928dab, #2c3e50, #3498db, #9b59b6); background-size: 400% 400%; animation: gradientFlow 15s ease infinite; padding: 2rem; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; } /* Smooth animated gradient movement */ @keyframes gradientFlow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #2d3748;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 500px;
+  animation: fadeInUp 0.8s ease;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;
+}
+
+.label {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.input,
+.textarea {
+  padding: 0.85rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: #ff758c;
+  box-shadow: 0 0 0 4px rgba(255, 117, 140, 0.3);
+  outline: none;
+  transform: scale(1.02);
+}
+
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.button {
+  width: 100%;
+  padding: 0.9rem;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #e75480, #ff4f81);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 117, 140, 0.4);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .form {
+    padding: 1.5rem;
+  }
+
+  .button {
+    font-size: 0.95rem;
+  }
+}
